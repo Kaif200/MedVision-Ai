@@ -1,0 +1,107 @@
+{
+  "custom_cnn": {
+    "acc": 0.22275,
+    "balanced_acc": 0.21038847077507913,
+    "macro_auc": 0.6908947749480222,
+    "recall_per_class": {
+      "Actinic keratosis / Bowen": 0.0,
+      "Basal cell carcinoma": 0.18531889290012032,
+      "Benign keratosis": 0.5951807228915663,
+      "Dermatofibroma": 0.0,
+      "Melanoma": 0.5869565217391305,
+      "Melanocytic nevus": 0.0,
+      "Vascular lesion": 0.10526315789473684
+    },
+    "n": 4000
+  },
+  "resnet50": {
+    "acc": 0.33775,
+    "balanced_acc": 0.33790292216801704,
+    "macro_auc": 0.7241768765914834,
+    "recall_per_class": {
+      "Actinic keratosis / Bowen": 0.07038123167155426,
+      "Basal cell carcinoma": 0.21419975932611313,
+      "Benign keratosis": 0.7228915662650602,
+      "Dermatofibroma": 0.2564102564102564,
+      "Melanoma": 0.18478260869565216,
+      "Melanocytic nevus": 0.44297082228116713,
+      "Vascular lesion": 0.47368421052631576
+    },
+    "n": 4000
+  },
+  "efficientnet_b0": {
+    "acc": 0.244,
+    "balanced_acc": 0.2596048283343522,
+    "macro_auc": 0.6836877998520696,
+    "recall_per_class": {
+      "Actinic keratosis / Bowen": 0.03519061583577713,
+      "Basal cell carcinoma": 0.21058965102286403,
+      "Benign keratosis": 0.7855421686746988,
+      "Dermatofibroma": 0.15384615384615385,
+      "Melanoma": 0.10386473429951691,
+      "Melanocytic nevus": 0.23872679045092837,
+      "Vascular lesion": 0.2894736842105263
+    },
+    "n": 4000
+  },
+  "densenet121": {
+    "acc": 0.25475,
+    "balanced_acc": 0.28935944322244406,
+    "macro_auc": 0.6895699375095409,
+    "recall_per_class": {
+      "Actinic keratosis / Bowen": 0.04398826979472141,
+      "Basal cell carcinoma": 0.23826714801444043,
+      "Benign keratosis": 0.7807228915662651,
+      "Dermatofibroma": 0.3076923076923077,
+      "Melanoma": 0.13526570048309178,
+      "Melanocytic nevus": 0.23010610079575597,
+      "Vascular lesion": 0.2894736842105263
+    },
+    "n": 4000
+  },
+  "mobilenet_v2": {
+    "acc": 0.2895,
+    "balanced_acc": 0.2877924864147833,
+    "macro_auc": 0.684294801193777,
+    "recall_per_class": {
+      "Actinic keratosis / Bowen": 0.04985337243401759,
+      "Basal cell carcinoma": 0.15042117930204574,
+      "Benign keratosis": 0.708433734939759,
+      "Dermatofibroma": 0.3076923076923077,
+      "Melanoma": 0.1570048309178744,
+      "Melanocytic nevus": 0.3779840848806366,
+      "Vascular lesion": 0.2631578947368421
+    },
+    "n": 4000
+  },
+  "vit_tiny": {
+    "acc": 0.345,
+    "balanced_acc": 0.3205243652609334,
+    "macro_auc": 0.7310537190317324,
+    "recall_per_class": {
+      "Actinic keratosis / Bowen": 0.093841642228739,
+      "Basal cell carcinoma": 0.2575210589651023,
+      "Benign keratosis": 0.5566265060240964,
+      "Dermatofibroma": 0.20512820512820512,
+      "Melanoma": 0.5652173913043478,
+      "Melanocytic nevus": 0.27586206896551724,
+      "Vascular lesion": 0.2894736842105263
+    },
+    "n": 4000
+  },
+  "biomedclip": {
+    "acc": 0.2965,
+    "balanced_acc": 0.3526978112322269,
+    "macro_auc": 0.7678338791807094,
+    "recall_per_class": {
+      "Actinic keratosis / Bowen": 0.25806451612903225,
+      "Basal cell carcinoma": 0.21179302045728038,
+      "Benign keratosis": 0.5277108433734939,
+      "Dermatofibroma": 0.5128205128205128,
+      "Melanoma": 0.38164251207729466,
+      "Melanocytic nevus": 0.23474801061007958,
+      "Vascular lesion": 0.34210526315789475
+    },
+    "n": 4000
+  }
+}

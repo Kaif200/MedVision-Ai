@@ -1,0 +1,399 @@
+{
+ "model": "densenet121",
+ "ensemble": {
+  "accuracy": 0.9487179487179487,
+  "roc_auc": 0.980276134122288,
+  "f1": 0.9601990049751243,
+  "ece": 0.03841746934942322,
+  "ci95": {
+   "accuracy": [
+    0.9310897435897436,
+    0.9655849358974359
+   ],
+   "precision": [
+    0.9065179674442264,
+    0.9566359503196474
+   ],
+   "recall": [
+    0.9779783684890229,
+    0.9975524360280458
+   ],
+   "specificity": [
+    0.8388429752066116,
+    0.9189763650289966
+   ],
+   "f1": [
+    0.9450261780104712,
+    0.9736758589023337
+   ],
+   "roc_auc": [
+    0.9697489523533044,
+    0.9900249906312751
+   ]
+  },
+  "members": [
+   "custom_cnn",
+   "resnet50",
+   "efficientnet_b0",
+   "densenet121",
+   "mobilenet_v2",
+   "vit_tiny"
+  ]
+ },
+ "corruption": {
+  "clean": 0.9233333333333333,
+  "gaussian_noise": [
+   0.9266666666666666,
+   0.9366666666666666,
+   0.94
+  ],
+  "gaussian_blur": [
+   0.9333333333333333,
+   0.84,
+   0.64
+  ],
+  "brightness": [
+   0.9166666666666666,
+   0.9066666666666666,
+   0.84
+  ],
+  "contrast": [
+   0.9233333333333333,
+   0.9166666666666666,
+   0.7433333333333333
+  ],
+  "jpeg": [
+   0.9166666666666666,
+   0.8966666666666666,
+   0.84
+  ]
+ },
+ "adversarial": {
+  "fgsm": {
+   "0/255": 0.94,
+   "1/255": 0.82,
+   "2/255": 0.7666666666666667,
+   "4/255": 0.6866666666666666
+  },
+  "pgd": {
+   "0/255": 0.94,
+   "1/255": 0.4266666666666667,
+   "2/255": 0.14666666666666667,
+   "4/255": 0.03333333333333333
+  }
+ },
+ "ood_auroc": {
+  "noise": 1.0,
+  "other:skin_lesion": 0.6991333333333333,
+  "other:retina_dr": 0.9755555555555555,
+  "other:brain_mri": 0.9752111111111111
+ },
+ "external_validation": {
+  "dataset": "NIH ChestX-ray14 (Pneumonia vs No Finding)",
+  "n": 726,
+  "models": {
+   "custom_cnn": {
+    "external_auc": 0.6055085035175194,
+    "internal_auc": 0.9625904010519395,
+    "external_acc": 0.5275482093663911,
+    "external_sensitivity": 0.7024793388429752,
+    "external_specificity": 0.44008264462809915,
+    "external_ece": 0.3416675733140678
+   },
+   "resnet50": {
+    "external_auc": 0.6268441363294857,
+    "internal_auc": 0.9781503396888012,
+    "external_acc": 0.5674931129476584,
+    "external_sensitivity": 0.7107438016528925,
+    "external_specificity": 0.49586776859504134,
+    "external_ece": 0.2774512147936282
+   },
+   "efficientnet_b0": {
+    "external_auc": 0.6389847004985998,
+    "internal_auc": 0.9716962524654833,
+    "external_acc": 0.5578512396694215,
+    "external_sensitivity": 0.731404958677686,
+    "external_specificity": 0.47107438016528924,
+    "external_ece": 0.24338496018703976
+   },
+   "densenet121": {
+    "external_auc": 0.6772889488422922,
+    "internal_auc": 0.9837606837606837,
+    "external_acc": 0.571625344352617,
+    "external_sensitivity": 0.7479338842975206,
+    "external_specificity": 0.4834710743801653,
+    "external_ece": 0.3135563146641104
+   },
+   "mobilenet_v2": {
+    "external_auc": 0.6458489857250188,
+    "internal_auc": 0.9543392504930966,
+    "external_acc": 0.5399449035812672,
+    "external_sensitivity": 0.7231404958677686,
+    "external_specificity": 0.44834710743801653,
+    "external_ece": 0.2959876516962183
+   },
+   "vit_tiny": {
+    "external_auc": 0.6624889010313504,
+    "internal_auc": 0.9765943458251152,
+    "external_acc": 0.6239669421487604,
+    "external_sensitivity": 0.6115702479338843,
+    "external_specificity": 0.6301652892561983,
+    "external_ece": 0.23710496382936624
+   }
+  }
+ },
+ "explainability_consistency": {
+  "method_agreement": {
+   "spearman": {
+    "gradcam~gradcampp": 0.9255326356672665,
+    "gradcam~shap": 0.11657018488995456,
+    "gradcam~lime": 0.14125428702065704,
+    "gradcampp~shap": 0.11311586046592699,
+    "gradcampp~lime": 0.14009239775582746,
+    "shap~lime": 0.04158691345499224
+   },
+   "top20_iou": {
+    "gradcam~gradcampp": 0.918482075464586,
+    "gradcam~shap": 0.15457648781659317,
+    "gradcam~lime": 0.14774174059925066,
+    "gradcampp~shap": 0.16289696398477024,
+    "gradcampp~lime": 0.1534512645535624,
+    "shap~lime": 0.1361208939154522
+   },
+   "n_images": 10
+  },
+  "stability": {
+   "gradcam": {
+    "mean_spearman": 0.8926074692965672,
+    "min_spearman": 0.4649704369469494
+   },
+   "gradcampp": {
+    "mean_spearman": 0.9426429288409618,
+    "min_spearman": 0.7937297414973468
+   }
+  },
+  "deletion_faithfulness": {
+   "gradcam": {
+    "explanation_drop": 0.1265096992254257,
+    "random_drop": 0.23682094613711038,
+    "n": 30
+   },
+   "gradcampp": {
+    "explanation_drop": 0.11727619965871175,
+    "random_drop": 0.23682094613711038,
+    "n": 30
+   }
+  },
+  "cross_model": {
+   "custom_cnn~resnet50": 0.1596391165954109,
+   "custom_cnn~efficientnet_b0": -0.018508553738435796,
+   "custom_cnn~densenet121": 0.06944855397430556,
+   "resnet50~efficientnet_b0": -0.36710461201793215,
+   "resnet50~densenet121": -0.0703543625989771,
+   "efficientnet_b0~densenet121": -0.3362083648413914
+  }
+ },
+ "federated": {
+  "iid_like(alpha=100)": {
+   "task": "chest_xray",
+   "model": "custom_cnn",
+   "n_clients": 5,
+   "alpha": 100.0,
+   "rounds": 6,
+   "local_epochs": 1,
+   "client_sizes": [
+    499,
+    505,
+    551,
+    488,
+    457
+   ],
+   "client_label_dist": [
+    [
+     125,
+     374
+    ],
+    [
+     148,
+     357
+    ],
+    [
+     134,
+     417
+    ],
+    [
+     130,
+     358
+    ],
+    [
+     131,
+     326
+    ]
+   ],
+   "history": [
+    {
+     "round": 1,
+     "accuracy": 0.625,
+     "roc_auc": 0.9034297611220687,
+     "f1": 0.7692307692307693
+    },
+    {
+     "round": 2,
+     "accuracy": 0.6538461538461539,
+     "roc_auc": 0.9237234275695815,
+     "f1": 0.7826961770623743
+    },
+    {
+     "round": 3,
+     "accuracy": 0.8573717948717948,
+     "roc_auc": 0.9347797501643655,
+     "f1": 0.8883312421580929
+    },
+    {
+     "round": 4,
+     "accuracy": 0.8701923076923077,
+     "roc_auc": 0.9460716633793557,
+     "f1": 0.8946684005201561
+    },
+    {
+     "round": 5,
+     "accuracy": 0.8846153846153846,
+     "roc_auc": 0.9456552706552707,
+     "f1": 0.9097744360902256
+    },
+    {
+     "round": 6,
+     "accuracy": 0.8910256410256411,
+     "roc_auc": 0.9530078895463511,
+     "f1": 0.9130434782608695
+    }
+   ]
+  },
+  "non_iid(alpha=0.3)": {
+   "task": "chest_xray",
+   "model": "custom_cnn",
+   "n_clients": 5,
+   "alpha": 0.3,
+   "rounds": 6,
+   "local_epochs": 1,
+   "client_sizes": [
+    49,
+    292,
+    322,
+    137,
+    1700
+   ],
+   "client_label_dist": [
+    [
+     49,
+     0
+    ],
+    [
+     240,
+     52
+    ],
+    [
+     271,
+     51
+    ],
+    [
+     107,
+     30
+    ],
+    [
+     1,
+     1699
+    ]
+   ],
+   "history": [
+    {
+     "round": 1,
+     "accuracy": 0.625,
+     "roc_auc": 0.8734001753232525,
+     "f1": 0.7692307692307693
+    },
+    {
+     "round": 2,
+     "accuracy": 0.625,
+     "roc_auc": 0.8952662721893492,
+     "f1": 0.7692307692307693
+    },
+    {
+     "round": 3,
+     "accuracy": 0.625,
+     "roc_auc": 0.4277120315581854,
+     "f1": 0.7692307692307693
+    },
+    {
+     "round": 4,
+     "accuracy": 0.625,
+     "roc_auc": 0.34054898093359637,
+     "f1": 0.7692307692307693
+    },
+    {
+     "round": 5,
+     "accuracy": 0.625,
+     "roc_auc": 0.8638395792241945,
+     "f1": 0.7692307692307693
+    },
+    {
+     "round": 6,
+     "accuracy": 0.625,
+     "roc_auc": 0.7043830813061582,
+     "f1": 0.7692307692307693
+    }
+   ]
+  }
+ },
+ "ssl": {
+  "task": "chest_xray",
+  "ssl_epochs": 15,
+  "results": [
+   {
+    "label_fraction": 0.05,
+    "ssl": {
+     "n_labelled": 234,
+     "accuracy": 0.8846153846153846,
+     "roc_auc": 0.9555336401490248,
+     "f1": 0.9117647058823529
+    },
+    "scratch": {
+     "n_labelled": 234,
+     "accuracy": 0.8349358974358975,
+     "roc_auc": 0.8964716195485427,
+     "f1": 0.8763505402160864
+    }
+   },
+   {
+    "label_fraction": 0.1,
+    "ssl": {
+     "n_labelled": 469,
+     "accuracy": 0.9358974358974359,
+     "roc_auc": 0.9817663817663818,
+     "f1": 0.95
+    },
+    "scratch": {
+     "n_labelled": 469,
+     "accuracy": 0.9198717948717948,
+     "roc_auc": 0.9713017751479289,
+     "f1": 0.9363867684478372
+    }
+   },
+   {
+    "label_fraction": 0.25,
+    "ssl": {
+     "n_labelled": 1174,
+     "accuracy": 0.9407051282051282,
+     "roc_auc": 0.9803199649353496,
+     "f1": 0.9539227895392279
+    },
+    "scratch": {
+     "n_labelled": 1174,
+     "accuracy": 0.9166666666666666,
+     "roc_auc": 0.973405654174885,
+     "f1": 0.931758530183727
+    }
+   }
+  ]
+ }
+}

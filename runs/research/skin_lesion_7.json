@@ -1,0 +1,144 @@
+{
+ "model": "vit_tiny",
+ "ensemble": {
+  "accuracy": 0.6927680798004987,
+  "roc_auc": 0.948730333176538,
+  "f1": 0.5995850534562832,
+  "ece": 0.08414857141025794,
+  "ci95": {
+   "accuracy": [
+    0.6725561097256858,
+    0.712219451371571
+   ],
+   "precision": [
+    0.4970764624195342,
+    0.5700875423890985
+   ],
+   "recall": [
+    0.7063484785577352,
+    0.779844558763678
+   ],
+   "specificity": [
+    0.9456497553693035,
+    0.9527503069442302
+   ],
+   "f1": [
+    0.5618928279821184,
+    0.6336959383023212
+   ],
+   "roc_auc": [
+    0.9417525061248344,
+    0.9547854831488396
+   ]
+  },
+  "members": [
+   "custom_cnn",
+   "resnet50",
+   "efficientnet_b0",
+   "densenet121",
+   "mobilenet_v2",
+   "vit_tiny",
+   "biomedclip"
+  ]
+ },
+ "corruption": {
+  "clean": 0.7,
+  "gaussian_noise": [
+   0.705,
+   0.72,
+   0.645
+  ],
+  "gaussian_blur": [
+   0.735,
+   0.73,
+   0.705
+  ],
+  "brightness": [
+   0.71,
+   0.71,
+   0.575
+  ],
+  "contrast": [
+   0.62,
+   0.275,
+   0.205
+  ],
+  "jpeg": [
+   0.73,
+   0.67,
+   0.66
+  ]
+ },
+ "adversarial": {
+  "fgsm": {
+   "0/255": 0.7133333333333334,
+   "1/255": 0.4,
+   "2/255": 0.20666666666666667,
+   "4/255": 0.06666666666666667
+  },
+  "pgd": {
+   "0/255": 0.7133333333333334,
+   "1/255": 0.3466666666666667,
+   "2/255": 0.11333333333333333,
+   "4/255": 0.0
+  }
+ },
+ "ood_auroc": {
+  "noise": 0.9924000000000001,
+  "other:chest_xray": 0.9937777777777778,
+  "other:skin_lesion": 0.5000000000000001,
+  "other:retina_dr": 0.9850555555555556,
+  "other:brain_mri": 0.9967333333333334
+ },
+ "explainability_consistency": {
+  "method_agreement": {
+   "spearman": {
+    "gradcam~gradcampp": 0.8557531051925207,
+    "gradcam~shap": 0.16500991931113693,
+    "gradcam~lime": 0.17601049059074966,
+    "gradcampp~shap": 0.15070888886484007,
+    "gradcampp~lime": 0.21950288534942142,
+    "shap~lime": 0.15892848051016584
+   },
+   "top20_iou": {
+    "gradcam~gradcampp": 0.7358960702235011,
+    "gradcam~shap": 0.24564108105876525,
+    "gradcam~lime": 0.23801599604607393,
+    "gradcampp~shap": 0.23621880065690243,
+    "gradcampp~lime": 0.2712638377734066,
+    "shap~lime": 0.20339658340561956
+   },
+   "n_images": 10
+  },
+  "stability": {
+   "gradcam": {
+    "mean_spearman": 0.98199302376667,
+    "min_spearman": 0.9568719514280738
+   },
+   "gradcampp": {
+    "mean_spearman": 0.8744251820010546,
+    "min_spearman": 0.0
+   }
+  },
+  "deletion_faithfulness": {
+   "gradcam": {
+    "explanation_drop": 0.21770140479008357,
+    "random_drop": 0.13255698680877687,
+    "n": 30
+   },
+   "gradcampp": {
+    "explanation_drop": 0.28473337143659594,
+    "random_drop": 0.13255698680877687,
+    "n": 30
+   }
+  },
+  "cross_model": {
+   "custom_cnn~resnet50": 0.09134561498626735,
+   "custom_cnn~efficientnet_b0": 0.06319473118267517,
+   "custom_cnn~densenet121": -0.05768025606722285,
+   "resnet50~efficientnet_b0": -0.08464195208900308,
+   "resnet50~densenet121": 0.13070413845798762,
+   "efficientnet_b0~densenet121": -0.09878372861213874
+  }
+ }
+}

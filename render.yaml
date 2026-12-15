@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: medvision-ai
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: standard            # >= 2 GB RAM needed (PyTorch + several models + BiomedCLIP); "starter" (512 MB) will crash
+    healthCheckPath: /_stcore/health
+    autoDeploy: false
+    envVars:
+      - {key: PYTHONUTF8, value: "1"}
+    # Optional: keep case data / history DB across deploys (paid plans). Mount over data/, NOT runs/ (runs/ holds the baked-in checkpoints).
+    # disk: {name: medvision-data, mountPath: /app/data, sizeGB: 2}

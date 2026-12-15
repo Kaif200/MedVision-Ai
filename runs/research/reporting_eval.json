@@ -1,0 +1,118 @@
+{
+  "note": "SYNTHETIC benchmark; not clinical validation.",
+  "timing": {
+    "MR": {
+      "first_call_s": 14.99,
+      "warm_median_s": 5.44,
+      "warm_max_s": 5.88,
+      "n": 6,
+      "within_10s": 1.0
+    },
+    "CT": {
+      "first_call_s": 0.02,
+      "warm_median_s": 0.01,
+      "warm_max_s": 0.02,
+      "n": 6,
+      "within_10s": 1.0
+    }
+  },
+  "completeness": {
+    "MR": {
+      "sections": [
+        "clinical_history",
+        "comparison",
+        "technique",
+        "findings",
+        "impression"
+      ],
+      "image_analysis_available": true,
+      "open_placeholders": 5,
+      "ai_segments": 2,
+      "history_segments": 4,
+      "wrong_patient_excluded": 1,
+      "signoff_blockers_initially": 7
+    },
+    "CT": {
+      "sections": [
+        "clinical_history",
+        "comparison",
+        "technique",
+        "findings",
+        "impression"
+      ],
+      "image_analysis_available": false,
+      "open_placeholders": 7,
+      "ai_segments": 0,
+      "history_segments": 4,
+      "wrong_patient_excluded": 1,
+      "signoff_blockers_initially": 7
+    }
+  },
+  "history": {
+    "n_docs": 60,
+    "finding_negation_precision": 1.0,
+    "finding_negation_recall": 1.0,
+    "date_accuracy": 1.0,
+    "measurement_accuracy": 1.0,
+    "wrong_patient_exclusion": 1.0
+  },
+  "voice_edit_safety": {
+    "MR": {
+      "risky_by_category": {
+        "laterality": {
+          "n": 2,
+          "flagged_for_confirmation": 2
+        },
+        "numbers": {
+          "n": 2,
+          "flagged_for_confirmation": 2
+        },
+        "anatomy": {
+          "n": 2,
+          "flagged_for_confirmation": 2
+        },
+        "negation": {
+          "n": 2,
+          "flagged_for_confirmation": 2
+        }
+      },
+      "risky_recall": 1.0,
+      "harmless_applied_without_confirmation": "4/5",
+      "confirmed_edit_exact": true
+    },
+    "CT": {
+      "risky_by_category": {
+        "laterality": {
+          "n": 2,
+          "flagged_for_confirmation": 2
+        },
+        "numbers": {
+          "n": 2,
+          "flagged_for_confirmation": 2
+        },
+        "anatomy": {
+          "n": 2,
+          "flagged_for_confirmation": 2
+        },
+        "negation": {
+          "n": 2,
+          "flagged_for_confirmation": 2
+        }
+      },
+      "risky_recall": 1.0,
+      "harmless_applied_without_confirmation": "4/5",
+      "confirmed_edit_exact": true
+    },
+    "dictation_normalisation_exact": "7/7",
+    "dictation_failures": []
+  },
+  "consistency_checks": {
+    "n_cases": 30,
+    "detection_rate": {
+      "laterality": 1.0,
+      "measurement": 1.0,
+      "negation": 1.0
+    },
+    "false_positive_rate_on_clean": 0.0
+  }
+}

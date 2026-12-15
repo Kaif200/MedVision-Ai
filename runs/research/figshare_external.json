@@ -1,0 +1,50 @@
+{
+  "resnet50": {
+    "slice_acc_4class": 0.9035714285714286,
+    "tumour_detected": 1.0,
+    "slice_acc_tumour_types": 0.9035714285714286,
+    "patient_acc_4class": 0.905982905982906,
+    "n_slices": 560,
+    "n_patients": 117
+  },
+  "efficientnet_b0": {
+    "slice_acc_4class": 0.9482142857142857,
+    "tumour_detected": 1.0,
+    "slice_acc_tumour_types": 0.9482142857142857,
+    "patient_acc_4class": 0.9572649572649573,
+    "n_slices": 560,
+    "n_patients": 117
+  },
+  "densenet121": {
+    "slice_acc_4class": 0.9767857142857143,
+    "tumour_detected": 1.0,
+    "slice_acc_tumour_types": 0.9767857142857143,
+    "patient_acc_4class": 0.9829059829059829,
+    "n_slices": 560,
+    "n_patients": 117
+  },
+  "mobilenet_v2": {
+    "slice_acc_4class": 0.875,
+    "tumour_detected": 1.0,
+    "slice_acc_tumour_types": 0.875,
+    "patient_acc_4class": 0.8888888888888888,
+    "n_slices": 560,
+    "n_patients": 117
+  },
+  "vit_tiny": {
+    "slice_acc_4class": 0.9446428571428571,
+    "tumour_detected": 1.0,
+    "slice_acc_tumour_types": 0.9446428571428571,
+    "patient_acc_4class": 0.9487179487179487,
+    "n_slices": 560,
+    "n_patients": 117
+  },
+  "biomedclip": {
+    "slice_acc_4class": 0.9321428571428572,
+    "tumour_detected": 1.0,
+    "slice_acc_tumour_types": 0.9321428571428572,
+    "patient_acc_4class": 0.9316239316239316,
+    "n_slices": 560,
+    "n_patients": 117
+  }
+}

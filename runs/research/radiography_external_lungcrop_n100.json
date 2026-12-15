@@ -1,0 +1,107 @@
+{
+  "custom_cnn": {
+    "specificity_normal": 0.44,
+    "COVID-19": {
+      "sensitivity": 0.79,
+      "auc_vs_normal": 0.6987
+    },
+    "Viral pneumonia": {
+      "sensitivity": 0.86,
+      "auc_vs_normal": 0.7527
+    },
+    "Lung opacity": {
+      "sensitivity": 0.94,
+      "auc_vs_normal": 0.8528
+    }
+  },
+  "resnet50": {
+    "specificity_normal": 0.54,
+    "COVID-19": {
+      "sensitivity": 0.81,
+      "auc_vs_normal": 0.7738
+    },
+    "Viral pneumonia": {
+      "sensitivity": 0.91,
+      "auc_vs_normal": 0.8700000000000001
+    },
+    "Lung opacity": {
+      "sensitivity": 0.98,
+      "auc_vs_normal": 0.9219
+    }
+  },
+  "efficientnet_b0": {
+    "specificity_normal": 0.51,
+    "COVID-19": {
+      "sensitivity": 0.88,
+      "auc_vs_normal": 0.7638000000000001
+    },
+    "Viral pneumonia": {
+      "sensitivity": 0.86,
+      "auc_vs_normal": 0.7661000000000001
+    },
+    "Lung opacity": {
+      "sensitivity": 0.94,
+      "auc_vs_normal": 0.8387
+    }
+  },
+  "densenet121": {
+    "specificity_normal": 0.54,
+    "COVID-19": {
+      "sensitivity": 0.82,
+      "auc_vs_normal": 0.7524
+    },
+    "Viral pneumonia": {
+      "sensitivity": 0.95,
+      "auc_vs_normal": 0.8684999999999999
+    },
+    "Lung opacity": {
+      "sensitivity": 0.97,
+      "auc_vs_normal": 0.9057
+    }
+  },
+  "mobilenet_v2": {
+    "specificity_normal": 0.72,
+    "COVID-19": {
+      "sensitivity": 0.73,
+      "auc_vs_normal": 0.7521999999999999
+    },
+    "Viral pneumonia": {
+      "sensitivity": 0.78,
+      "auc_vs_normal": 0.7681
+    },
+    "Lung opacity": {
+      "sensitivity": 0.88,
+      "auc_vs_normal": 0.8688
+    }
+  },
+  "vit_tiny": {
+    "specificity_normal": 0.66,
+    "COVID-19": {
+      "sensitivity": 0.64,
+      "auc_vs_normal": 0.7300000000000001
+    },
+    "Viral pneumonia": {
+      "sensitivity": 0.87,
+      "auc_vs_normal": 0.8739
+    },
+    "Lung opacity": {
+      "sensitivity": 0.87,
+      "auc_vs_normal": 0.8759
+    }
+  },
+  "biomedclip": {
+    "specificity_normal": 0.53,
+    "COVID-19": {
+      "sensitivity": 0.83,
+      "auc_vs_normal": 0.8231999999999999
+    },
+    "Viral pneumonia": {
+      "sensitivity": 0.94,
+      "auc_vs_normal": 0.8964500000000001
+    },
+    "Lung opacity": {
+      "sensitivity": 0.96,
+      "auc_vs_normal": 0.93535
+    }
+  }
+}

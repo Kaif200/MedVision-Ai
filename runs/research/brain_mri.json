@@ -1,0 +1,196 @@
+{
+ "model": "densenet121",
+ "ensemble": {
+  "accuracy": 0.909375,
+  "roc_auc": 0.9872015625,
+  "f1": 0.9079055467662785,
+  "ece": 0.01259154830825752,
+  "ci95": {
+   "accuracy": [
+    0.895,
+    0.92375
+   ],
+   "precision": [
+    0.9019845100501268,
+    0.9272349765448594
+   ],
+   "recall": [
+    0.8946727741691505,
+    0.9224094621611982
+   ],
+   "specificity": [
+    0.965095377364253,
+    0.97448955574765
+   ],
+   "f1": [
+    0.892339104870814,
+    0.9219285854481282
+   ],
+   "roc_auc": [
+    0.9839075360094375,
+    0.990304559967925
+   ]
+  },
+  "members": [
+   "resnet50",
+   "efficientnet_b0",
+   "densenet121",
+   "mobilenet_v2",
+   "vit_tiny"
+  ]
+ },
+ "corruption": {
+  "clean": 0.9333333333333333,
+  "gaussian_noise": [
+   0.9433333333333334,
+   0.94,
+   0.9066666666666666
+  ],
+  "gaussian_blur": [
+   0.88,
+   0.69,
+   0.43
+  ],
+  "brightness": [
+   0.94,
+   0.9333333333333333,
+   0.91
+  ],
+  "contrast": [
+   0.9333333333333333,
+   0.92,
+   0.8966666666666666
+  ],
+  "jpeg": [
+   0.92,
+   0.93,
+   0.86
+  ]
+ },
+ "adversarial": {
+  "fgsm": {
+   "0/255": 0.9266666666666666,
+   "1/255": 0.6733333333333333,
+   "2/255": 0.6066666666666667,
+   "4/255": 0.52
+  },
+  "pgd": {
+   "0/255": 0.9266666666666666,
+   "1/255": 0.14,
+   "2/255": 0.02,
+   "4/255": 0.0
+  }
+ },
+ "ood_auroc": {
+  "noise": 1.0,
+  "other:chest_xray": 0.9988666666666666,
+  "other:skin_lesion": 0.9872666666666666,
+  "other:retina_dr": 0.9803777777777778
+ },
+ "explainability_consistency": {
+  "method_agreement": {
+   "spearman": {
+    "gradcam~gradcampp": 0.9826072664529792,
+    "gradcam~shap": 0.4596200935748215,
+    "gradcam~lime": 0.23129406358703944,
+    "gradcampp~shap": 0.4797565349737277,
+    "gradcampp~lime": 0.22727133046094433,
+    "shap~lime": 0.13660538406790207
+   },
+   "top20_iou": {
+    "gradcam~gradcampp": 0.8308314572657244,
+    "gradcam~shap": 0.24766665037570657,
+    "gradcam~lime": 0.22215727033115265,
+    "gradcampp~shap": 0.255711655368919,
+    "gradcampp~lime": 0.2245872652764362,
+    "shap~lime": 0.17775195338946898
+   },
+   "n_images": 10
+  },
+  "stability": {
+   "gradcam": {
+    "mean_spearman": 0.9937153688514414,
+    "min_spearman": 0.9857296004118682
+   },
+   "gradcampp": {
+    "mean_spearman": 0.994434697043732,
+    "min_spearman": 0.9864872128376077
+   }
+  },
+  "deletion_faithfulness": {
+   "gradcam": {
+    "explanation_drop": 0.27214538753032685,
+    "random_drop": 0.354374897480011,
+    "n": 30
+   },
+   "gradcampp": {
+    "explanation_drop": 0.274372132619222,
+    "random_drop": 0.354374897480011,
+    "n": 30
+   }
+  },
+  "cross_model": {
+   "custom_cnn~resnet50": 0.11843076132283778,
+   "custom_cnn~efficientnet_b0": 0.02368228437273836,
+   "custom_cnn~densenet121": 0.26991570340521653,
+   "resnet50~efficientnet_b0": 0.5185386248395063,
+   "resnet50~densenet121": 0.7776091606356037,
+   "efficientnet_b0~densenet121": 0.5153333676372075
+  }
+ },
+ "external_validation": {
+  "dataset": "Navoneel brain-MRI tumour vs no-tumour (Kaggle, independent source)",
+  "n": 192,
+  "task": "tumour_vs_none",
+  "models": {
+   "resnet50": {
+    "internal_auc": NaN,
+    "external_auc": 0.8891020052310374,
+    "external_acc": 0.4427083333333333,
+    "external_sensitivity": 0.3096774193548387,
+    "external_specificity": 1.0,
+    "external_ece": NaN
+   },
+   "efficientnet_b0": {
+    "internal_auc": NaN,
+    "external_auc": 0.8608544027898867,
+    "external_acc": 0.5625,
+    "external_sensitivity": 0.45806451612903226,
+    "external_specificity": 1.0,
+    "external_ece": NaN
+   },
+   "densenet121": {
+    "internal_auc": NaN,
+    "external_auc": 0.9433304272013949,
+    "external_acc": 0.4947916666666667,
+    "external_sensitivity": 0.3741935483870968,
+    "external_specificity": 1.0,
+    "external_ece": NaN
+   },
+   "mobilenet_v2": {
+    "internal_auc": NaN,
+    "external_auc": 0.8648648648648649,
+    "external_acc": 0.4791666666666667,
+    "external_sensitivity": 0.3548387096774194,
+    "external_specificity": 1.0,
+    "external_ece": NaN
+   },
+   "vit_tiny": {
+    "internal_auc": NaN,
+    "external_auc": 0.855797733217088,
+    "external_acc": 0.4322916666666667,
+    "external_sensitivity": 0.2967741935483871,
+    "external_specificity": 1.0,
+    "external_ece": NaN
+   },
+   "biomedclip": {
+    "internal_auc": NaN,
+    "external_auc": 0.9450741063644289,
+    "external_acc": 0.6979166666666666,
+    "external_sensitivity": 0.6258064516129033,
+    "external_specificity": 1.0,
+    "external_ece": NaN
+   }
+  }
+ }
+}

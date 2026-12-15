@@ -1,0 +1,37 @@
+torch>=2.2
+torchvision>=0.17
+timm>=1.0
+medmnist>=3.0
+kagglehub>=0.3
+numpy
+pandas
+scikit-learn
+scipy
+opencv-python-headless
+albumentations>=2.0
+Pillow
+shap>=0.45
+lime
+scikit-image
+matplotlib
+seaborn
+plotly
+reportlab
+fastapi
+uvicorn
+python-multipart
+SQLAlchemy>=2.0
+pydantic>=2
+httpx
+streamlit
+pytest
+# --- optional research extras (open-source tools used by the robustness work) ---
+open_clip_torch      # BiomedCLIP backbone (Microsoft, via Hugging Face hub)
+torchattacks         # PGD adversarial training / attacks
+pytorch-ood          # additional OOD detectors
+torchxrayvision      # lung segmentation for lung-region cropping (research utility)
+h5py                 # reading the figshare brain-tumour .mat files
+pydicom
+pypdf
+python-docx
+# optional, for local voice dictation (needs a downloaded model): faster-whisper
